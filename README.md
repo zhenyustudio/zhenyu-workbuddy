@@ -4,6 +4,8 @@
 
 **[下载帧屿 Skill · ZIP](https://github.com/zhenyustudio/zhenyu-workbuddy/releases/latest/download/zhenyu.zip)**　｜　[帧屿本地接入](https://zhenyuhub.com/zh-CN/connect)　｜　[模型与价格](https://zhenyuhub.com/zh-CN/api/models)
 
+**先核对适用范围。** 当前[帧屿登录页](https://zhenyuhub.com/zh-CN/login)要求使用者确认自己是合法企业或个体工商户，仅用于自身电商经营，且不用于公众号传播、舆论、社交及直播等用途。请核对登录页和[服务条款](https://zhenyuhub.com/zh-CN/terms)，不符合确认条件时请勿勾选或接入。
+
 ## 从抖音截图过来
 
 可以把截图发给 WorkBuddy，附一句话。
