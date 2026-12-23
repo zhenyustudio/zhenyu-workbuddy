@@ -10,13 +10,17 @@
 
 > 帮我从 github.com/zhenyustudio/zhenyu-workbuddy 获取帧屿 Skill，核对来源和授权范围，带我安装并接入帧屿。先不充值，不要发送测试请求。
 
-截图帮助识别网址。第三方技能的安装方式取决于客户端，不能保证发图后自动安装。需要手动导入时，下载上面的 **zhenyu.zip** 原包，在桌面版 **专家·技能·连接器 → 技能 → 添加技能 → 上传技能** 中选择文件。请勿上传 GitHub 的源码压缩包。[WorkBuddy 技能说明](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)
+截图帮助识别网址。第三方技能的安装方式取决于客户端，不能保证发图后自动安装。[WorkBuddy 技能说明](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)
+
+1. 下载上面的 **zhenyu.zip**。进入桌面版 **专家·技能·连接器 → 技能 → 添加技能 → 上传技能**。
+2. 拖入 ZIP。如果弹窗只能选择文件夹，就解压后选直接包含 `SKILL.md` 和 `scripts` 的 **zhenyu-workbuddy** 文件夹。
+3. 核对来源和客户端检查结果，同意后点 **继续安装**。进入 **已安装**，确认 `zhenyu-workbuddy` 开关已开启。
 
 ## 登录并配置
 
 1. 启用技能后，在 WorkBuddy 里说「帮我接入帧屿 AI」。从 GT-6.3 Astra、GM-4 Neon、GM-4 Carbon 选一个。选项取自帧屿模型目录，能否接入以当前账号权限为准。
 2. 阅读下方权限说明，同意后由助手在本机发起申请。只在自己刚发起的 **zhenyuhub.com** 页面登录、核对账号及授权。若只看到背景视频，点右上角「登录」。不要把验证码、密钥或登录链接发给别人，也不要发进聊天。
-3. 完成授权后，帧屿提供的 TokenGo 连接工具负责写入 WorkBuddy 配置。等待状态检查完成，新建对话或重启 WorkBuddy，在模型列表核对并选择新模型。配置成功不代表已经试用或切换了默认模型。
+3. 完成授权后，帧屿提供的 TokenGo 连接工具负责写入 WorkBuddy 配置。等待状态检查完成，新建对话或重启 WorkBuddy，展开模型列表并向下滚动，找到「帧屿AI」开头的选项。例如 `帧屿AI · gt-6.3-astra:gt-6.3-astra` 是同一个模型的显示名称和 ID。需要使用时再选中。配置成功不代表已经试用或切换了默认模型。
 
 ## 同意前请确认
 
